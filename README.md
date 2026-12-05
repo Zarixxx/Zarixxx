@@ -15,7 +15,7 @@
 
 <sub>▓▒░░░░░░░░░░░░░░░░░░░░░░░░░░░░</sub>
 
-▸ **Zarixxx** &nbsp;·&nbsp; citylightss<br>
+▸ **Zarixxx** &nbsp;·&nbsp;<br>
 ▸ estudiante de ASIR<br>
 ▸ enfocado con las redes y la ciberseguridad<br>
 ▸ <i>entender cómo se rompe todo, para poder protegerlo</i><br>
