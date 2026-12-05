@@ -17,9 +17,9 @@
 
 ▸ **Zarixxx** &nbsp;·&nbsp; citylightss<br>
 ▸ estudiante de ASIR<br>
-▸ obsesionado con las redes y la ciberseguridad<br>
+▸ enfocado con las redes y la ciberseguridad<br>
 ▸ <i>entender cómo se rompe todo, para poder protegerlo</i><br>
-▸ dark mode. siempre.
+▸ soltero
 
 <br>
 
